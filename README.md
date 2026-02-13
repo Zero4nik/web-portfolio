@@ -1,1 +1,3 @@
-![МОЙПОРТФОЛИОСАЙТ](https://github.com/user-attachments/assets/b01c7639-76f7-4c28-a8b1-3aa123671ada)
+![МОЙПОРТФОЛИОСАЙТ](https://github.com/user-attachments/assets/1fa943b1-acb0-4aa9-8c72-5b480d29e28a)
+
+
