@@ -1,0 +1,285 @@
+.ContainerMainInfo {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+  align-items: center;
+  padding: 60px;
+  min-height: 100vh;
+  padding-top: 100px;
+}
+
+.infoText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.spanName {
+  color: #00c8dd;
+  text-shadow: 0 0 20px rgba(0, 200, 221, 0.8),
+               0 0 30px rgba(0, 200, 221, 0.6),
+               0 0 40px rgba(0, 200, 221, 0.4),
+               0 0 50px rgba(0, 200, 221, 0.2);
+}
+
+.mainInfo {
+  font-size: 25px;
+  margin: 0px auto 10px 0px;
+  line-height: 1.7;
+  max-width: 600px;
+  color: gray;
+}
+
+.infoName {
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.workName {
+  margin: 30px 0px;
+  font-weight: 600;
+  font-size: 25px;
+  color: #00c8dd;
+}
+
+.socialNetworks {
+  display: flex;
+  position: relative;
+}
+
+.ContactMeBtn {
+  background-color: #00c8dd;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 20px;
+  width: 210px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.35s linear;
+  border: none;
+  margin-top: 20px;
+}
+
+.ContactMeBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 200, 221, 0.3);
+}
+
+.AvatarInfo {
+  width: 550px;
+  height: 550px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 10px #fff,
+              0 0 20px #fff,
+              0 0 30px #fff,
+              0 0 40px rgba(255, 255, 255, 0.5);
+}
+
+.MyContact {
+  display: flex;
+  gap: 15px;
+  flex-direction: row;
+  margin: 25px 0 10px;
+}
+
+.MyContact a {
+  font-size: 28px;
+  color: #00c8dd;
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid #00c8dd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  box-shadow: 0 0 5px rgba(0, 200, 221, 0.8),
+              0 0 10px rgba(0, 200, 221, 0.6),
+              0 0 15px rgba(0, 200, 221, 0.4),
+              0 0 20px rgba(0, 200, 221, 0.2);
+  transition: all 0.3s ease;
+}
+
+.MyContact a:hover {
+  background-color: #00c8dd;
+  color: black;
+}
+
+@media (max-width: 1200px) {
+  .ContainerMainInfo {
+    gap: 30px;
+    padding: 100px 40px 40px;
+  }
+  
+  .infoName {
+    font-size: 48px;
+  }
+  
+  .AvatarInfo {
+    width: 450px;
+    height: 450px;
+  }
+  
+  .mainInfo {
+    font-size: 22px;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .ContainerMainInfo {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 50px;
+    padding: 100px 30px 40px;
+  }
+  
+  .infoText {
+    align-items: center;
+  }
+  
+  .infoName {
+    font-size: 42px;
+  }
+  
+  .workName {
+    font-size: 22px;
+    margin: 20px 0;
+  }
+  
+  .mainInfo {
+    font-size: 20px;
+    text-align: center;
+    margin: 0 auto 20px;
+  }
+  
+  .MyContact {
+    justify-content: center;
+  }
+  
+  .AvatarInfo {
+    width: 350px;
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ContainerMainInfo {
+    padding: 90px 20px 30px;
+    gap: 40px;
+  }
+  
+  .infoName {
+    font-size: 36px;
+  }
+  
+  .spanName {
+    text-shadow: 0 0 10px rgba(0, 200, 221, 0.8),
+                 0 0 20px rgba(0, 200, 221, 0.6),
+                 0 0 30px rgba(0, 200, 221, 0.4);
+  }
+  
+  .workName {
+    font-size: 20px;
+    margin: 15px 0;
+  }
+  
+  .mainInfo {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 100%;
+  }
+  
+  .AvatarInfo {
+    width: 280px;
+    height: 280px;
+  }
+  
+  .MyContact a {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    padding: 6px;
+  }
+  
+  .ContactMeBtn {
+    width: 180px;
+    padding: 12px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ContainerMainInfo {
+    padding: 80px 15px 20px;
+    gap: 30px;
+  }
+  
+  .infoName {
+    font-size: 32px;
+  }
+  
+  .workName {
+    font-size: 18px;
+    margin: 12px 0;
+  }
+  
+  .mainInfo {
+    font-size: 16px;
+  }
+  
+  .AvatarInfo {
+    width: 220px;
+    height: 220px;
+  }
+  
+  .MyContact {
+    gap: 10px;
+    margin: 20px 0 5px;
+  }
+  
+  .MyContact a {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    padding: 5px;
+  }
+  
+  .ContactMeBtn {
+    width: 160px;
+    padding: 10px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 320px) {
+  .infoName {
+    font-size: 28px;
+  }
+  
+  .workName {
+    font-size: 16px;
+  }
+  
+  .mainInfo {
+    font-size: 14px;
+  }
+  
+  .AvatarInfo {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .MyContact a {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+  }
+  
+  .ContactMeBtn {
+    width: 140px;
+    padding: 8px;
+    font-size: 14px;
+  }
+}

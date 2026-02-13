@@ -1,0 +1,255 @@
+.ContactContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px 60px;
+  position: relative;
+}
+
+.ContactHeader {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 700;
+  color: #00c8dd;
+  text-shadow: 0 0 10px rgba(0, 200, 221, 0.8),
+               0 0 20px rgba(0, 200, 221, 0.6),
+               0 0 30px rgba(0, 200, 221, 0.4),
+               0 0 40px rgba(0, 200, 221, 0.2);
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.panelContact {
+  border: 2px solid #00c8dd;
+  box-shadow: 0 0 10px rgba(0, 200, 221, 0.8),
+              0 0 20px rgba(0, 200, 221, 0.6),
+              0 0 30px rgba(0, 200, 221, 0.4),
+              0 0 40px rgba(0, 200, 221, 0.2);
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  padding: 50px;
+  width: 90%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.panelContact header {
+  text-align: center;
+  color: #00c8dd;
+  text-shadow: 0 0 5px rgba(0, 200, 221, 0.8),
+               0 0 10px rgba(0, 200, 221, 0.6),
+               0 0 16px rgba(0, 200, 221, 0.4),
+               0 0 20px rgba(0, 200, 221, 0.2);
+  font-size: 35px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.panelContact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.panelContact input,
+.panelContact textarea {
+  color: #00c8dd;
+  background-color: #000000;
+  border: 2px solid #00c8dd;
+  padding: 15px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 450px;
+  font-size: 23px;
+  font-weight: 600;
+  transition: 0.35s linear;
+}
+
+.panelContact textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+.panelContact input:hover,
+.panelContact textarea:hover,
+.panelContact button:hover {
+  color: black;
+  background-color: #00c8dd;
+  transform: translateY(-5px);
+  box-shadow: 0px 15px 20px rgba(0, 200, 221, 0.3);
+}
+
+.panelContact button {
+  color: #00c8dd;
+  background-color: #000000;
+  border: 2px solid #00c8dd;
+  padding: 15px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 450px;
+  font-size: 23px;
+  font-weight: 600;
+  transition: 0.35s linear;
+  cursor: pointer;
+}
+
+.panelContact a {
+  font-size: 28px;
+  color: #00c8dd;
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid #00c8dd;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 5px rgba(0, 200, 221, 0.8),
+              0 0 10px rgba(0, 200, 221, 0.6),
+              0 0 15px rgba(0, 200, 221, 0.4),
+              0 0 20px rgba(0, 200, 221, 0.2);
+  transition: all 0.3s ease;
+}
+
+.panelContact a:hover {
+  background-color: #00c8dd;
+  color: black;
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 0 25px rgba(0, 200, 221, 0.8);
+}
+
+.PanelContactMe {
+  display: flex;
+  gap: 25px;
+  flex-direction: row;
+  justify-content: center;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 5px;
+  text-align: left;
+  width: 100%;
+  max-width: 450px;
+  user-select: none;
+  padding-left: 10px;
+}
+
+@media (max-width: 768px) {
+  .ContactContainer {
+    padding: 90px 15px 40px;
+  }
+  
+  .ContactHeader {
+    font-size: 42px;
+    margin-bottom: 30px;
+  }
+  
+  .panelContact {
+    padding: 35px 25px;
+    width: 95%;
+  }
+  
+  .panelContact header {
+    font-size: 30px;
+  }
+  
+  .panelContact input,
+  .panelContact textarea,
+  .panelContact button {
+    font-size: 20px;
+    padding: 12px;
+  }
+  
+  .PanelContactMe {
+    gap: 20px;
+  }
+  
+  .panelContact a {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    padding: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ContactContainer {
+    padding: 80px 10px 30px;
+  }
+  
+  .ContactHeader {
+    font-size: 36px;
+    margin-bottom: 25px;
+  }
+  
+  .panelContact {
+    padding: 25px 15px;
+    width: 100%;
+  }
+  
+  .panelContact header {
+    font-size: 26px;
+  }
+  
+  .panelContact input,
+  .panelContact textarea,
+  .panelContact button {
+    font-size: 18px;
+    padding: 10px;
+    max-width: 100%;
+  }
+  
+  .error {
+    font-size: 12px;
+    max-width: 100%;
+  }
+  
+  .PanelContactMe {
+    gap: 15px;
+  }
+  
+  .panelContact a {
+    width: 38px;
+    height: 38px;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 320px) {
+  .ContactHeader {
+    font-size: 32px;
+  }
+  
+  .panelContact header {
+    font-size: 22px;
+  }
+  
+  .panelContact input,
+  .panelContact textarea,
+  .panelContact button {
+    font-size: 16px;
+    padding: 8px;
+  }
+  
+  .PanelContactMe {
+    gap: 10px;
+  }
+  
+  .panelContact a {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+  }
+}

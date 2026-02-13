@@ -1,0 +1,257 @@
+.AboutContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  position: relative;
+}
+
+.headerAbout {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 700;
+  color: #00c8dd;
+  text-shadow: 0 0 10px rgba(0, 200, 221, 0.8),
+               0 0 20px rgba(0, 200, 221, 0.6),
+               0 0 30px rgba(0, 200, 221, 0.4),
+               0 0 40px rgba(0, 200, 221, 0.2);
+  margin-bottom: 60px;
+  width: 100%;
+  position: relative;
+  bottom: auto;
+}
+
+.AboutMeInfo {
+  display: flex;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.AboutMyText {
+  padding: 35px;
+  max-width: 800px;
+  border: 3px #00c8dd solid;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 200, 221, 0.8),
+              0 0 30px rgba(0, 200, 221, 0.6),
+              0 0 40px rgba(0, 200, 221, 0.4),
+              0 0 50px rgba(0, 200, 221, 0.2);
+  flex: 1;
+}
+
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.AboutAvatar {
+  height: 450px;
+  width: 450px;
+  border: 3px #00c8dd solid;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 200, 221, 0.8),
+              0 0 30px rgba(0, 200, 221, 0.6),
+              0 0 40px rgba(0, 200, 221, 0.4),
+              0 0 50px rgba(0, 200, 221, 0.2);
+  object-fit: cover;
+}
+
+.AboutDeveloper {
+  color: #00c8dd;
+  text-shadow: 0 0 10px rgba(0, 200, 221, 0.8),
+               0 0 20px rgba(0, 200, 221, 0.6),
+               0 0 30px rgba(0, 200, 221, 0.4),
+               0 0 40px rgba(0, 200, 221, 0.2);
+  font-size: 30px;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.TextAbout {
+  font-size: 25px;
+  line-height: 1.4;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+.AllAboutMySkills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.AboutMySkills {
+  width: calc(50% - 8px);
+  background-color: #00707e;
+  border: 4px #008c9e solid;
+  border-radius: 16px;
+  font-size: 25px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.35s linear;
+  user-select: none;
+  color: white;
+}
+
+.AboutMySkills:hover {
+  background-color: #00c8dd;
+  color: black;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 200, 221, 0.3);
+}
+
+@media (max-width: 1200px) {
+  .AboutMeInfo {
+    gap: 30px;
+    padding: 0 20px;
+  }
+  
+  .AboutAvatar {
+    height: 400px;
+    width: 400px;
+  }
+  
+  .AboutMyText {
+    padding: 30px;
+  }
+  
+  .TextAbout {
+    font-size: 22px;
+  }
+  
+  .AboutMySkills {
+    font-size: 22px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .AboutMeInfo {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .AboutAvatar {
+    height: 350px;
+    width: 350px;
+    margin: 0;
+  }
+  
+  .headerAbout {
+    font-size: 40px;
+    margin-bottom: 40px;
+  }
+  
+  .AboutDeveloper {
+    font-size: 28px;
+    text-align: center;
+  }
+  
+  .AboutMyText {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .AboutContainer {
+    padding: 60px 15px;
+  }
+  
+  .headerAbout {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+  
+  .AboutAvatar {
+    height: 300px;
+    width: 300px;
+  }
+  
+  .AboutMyText {
+    padding: 25px;
+  }
+  
+  .AboutDeveloper {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .TextAbout {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+  
+  .AboutMySkills {
+    width: 100%;
+    font-size: 20px;
+    padding: 12px;
+  }
+  
+  .AllAboutMySkills {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .AboutContainer {
+    padding: 50px 10px;
+  }
+  
+  .headerAbout {
+    font-size: 32px;
+    margin-bottom: 25px;
+  }
+  
+  .AboutAvatar {
+    height: 250px;
+    width: 250px;
+  }
+  
+  .AboutMyText {
+    padding: 20px;
+  }
+  
+  .AboutDeveloper {
+    font-size: 22px;
+    letter-spacing: 1px;
+  }
+  
+  .TextAbout {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .AboutMySkills {
+    font-size: 18px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 320px) {
+  .headerAbout {
+    font-size: 28px;
+  }
+  
+  .AboutAvatar {
+    height: 200px;
+    width: 200px;
+  }
+  
+  .AboutDeveloper {
+    font-size: 20px;
+  }
+  
+  .TextAbout {
+    font-size: 16px;
+  }
+  
+  .AboutMySkills {
+    font-size: 16px;
+    padding: 8px;
+  }
+}

@@ -1,0 +1,159 @@
+.containerHeader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(18, 18, 18, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(0, 200, 221, 0.3);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+.header-info {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.PortfolioHeader {
+  font-size: 28px;
+  font-weight: 700;
+  color: #00c8dd;
+  text-shadow: 0 0 10px rgba(0, 200, 221, 0.5);
+  letter-spacing: 1px;
+  cursor: default;
+}
+
+.allLinkBtn {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.linkBtn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 16px;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.linkBtn::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: #00c8dd;
+  transition: width 0.3s ease;
+}
+
+.linkBtn:hover::after {
+  width: 80%;
+}
+
+.burger-menu {
+  display: none;
+  font-size: 28px;
+  color: #00c8dd;
+  cursor: pointer;
+  z-index: 1001;
+  transition: color 0.3s;
+}
+
+.burger-menu:hover {
+  color: white;
+}
+
+
+@media (max-width: 768px) {
+  .header-info {
+    padding: 15px 20px;
+  }
+
+  .PortfolioHeader {
+    font-size: 24px;
+  }
+
+  .burger-menu {
+    display: block;
+  }
+
+  .allLinkBtn {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    transition: right 0.3s ease;
+    z-index: 1000;
+    border-left: 2px solid #00c8dd;
+    box-shadow: -5px 0 30px rgba(0, 200, 221, 0.2);
+  }
+
+  .allLinkBtn.active {
+    right: 0;
+  }
+
+  .linkBtn {
+    font-size: 24px;
+    padding: 15px 30px;
+  }
+
+  .linkBtn::after {
+    bottom: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-info {
+    padding: 12px 15px;
+  }
+
+  .PortfolioHeader {
+    font-size: 22px;
+  }
+
+  .allLinkBtn {
+    width: 85%;
+  }
+
+  .linkBtn {
+    font-size: 20px;
+    padding: 12px 25px;
+  }
+
+  .burger-menu {
+    font-size: 26px;
+  }
+}
+
+/* Маленькие телефоны */
+@media (max-width: 320px) {
+  .PortfolioHeader {
+    font-size: 20px;
+  }
+
+  .allLinkBtn {
+    width: 100%;
+  }
+
+  .linkBtn {
+    font-size: 18px;
+  }
+}
